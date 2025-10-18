@@ -9,9 +9,9 @@ from telebot.types import InlineKeyboardMarkup, InlineKeyboardButton
 import numpy as np
 
 bot = telebot.TeleBot(TOKEN)
-#Branch test
+
 user_context = {}
-#Commands
+
 commands = [
     BotCommand(command="/start", description="Начало")
 ]
